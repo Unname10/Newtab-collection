@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Uname - Newtab",
+  "description": "Cách đơn giản để cá nhân hóa Tab mới của bạn! - Thay đổi background.jpg để đổi hình ảnh",
+  "version": "1.0",
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "icons": {
+    "128": "128.png"
+  }
+}

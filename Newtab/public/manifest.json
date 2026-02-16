@@ -1,0 +1,24 @@
+{
+    "name": "Newtab - Image",
+    "description": "Cá nhân hóa Tab mới của bạn!",
+    "version": "1.0",
+    "manifest_version": 3,
+    "permissions": ["storage", "topSites"],
+    "chrome_url_overrides": {
+        "newtab": "./index.html"
+    },
+    "action": {
+        "default_icon": {
+            "16": "./favicons/16.png",
+            "32": "./favicons/32.png",
+            "48": "./favicons/48.png",
+            "128": "./favicons/128.png"
+        }
+    },
+    "icons": {
+        "16": "./favicons/16.png",
+        "32": "./favicons/32.png",
+        "48": "./favicons/48.png",
+        "128": "./favicons/128.png"
+    }
+}

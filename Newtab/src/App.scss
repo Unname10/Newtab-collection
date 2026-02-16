@@ -1,0 +1,88 @@
+@import 'normalize.css';
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+Pro&display=swap');
+
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+::-webkit-scrollbar-track {
+    border-radius: 10px;
+    background: rgba(0, 0, 0, 0.1);
+    border: 1px solid #45b6a1;
+}
+::-webkit-scrollbar-thumb {
+    border-radius: 10px;
+    border: 1px solid #b4ebe1;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #2b7568;
+}
+
+body {
+    margin: 0;
+}
+
+.App,
+.background {
+    width: 100%;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+}
+
+.background {
+    &:not(:first-child) {
+        opacity: 0;
+    }
+    transition: opacity 0.3s ease-in-out;
+}
+
+.App {
+    background: linear-gradient(to right, #acb6e5, #74ebd5);
+    font-family: 'Source Sans Pro', sans-serif;
+    user-select: none;
+
+    .topGradient {
+        height: 10vw;
+        background: linear-gradient(to bottom, rgba(0, 0, 0, 1), rgba(255, 0, 0, 0));
+        opacity: 0.2;
+    }
+
+    .bottomGradient {
+        position: absolute;
+        bottom: 0;
+        width: 100%;
+        height: 5vw;
+        background: linear-gradient(to top, rgba(0, 0, 0, 1), rgba(255, 0, 0, 0));
+        opacity: 0.5;
+    }
+
+    nav {
+        position: absolute;
+        top: 3.2%;
+        left: 1.6%;
+        display: flex;
+        justify-content: space-between;
+        width: 13%;
+        min-width: 250px;
+    }
+
+    #snow {
+        pointer-events: none;
+        position: fixed;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        overflow: hidden;
+        .snowflake {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            background: linear-gradient(white, white);
+            border-radius: 50%;
+            filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.795));
+        }
+    }
+}
